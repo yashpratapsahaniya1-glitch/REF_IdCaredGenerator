@@ -1,0 +1,6 @@
+{
+  "Name": "REF_IdCaredGenerator",
+  "ProjectType": "Process",
+  "Description": "Robotic Enterprise Framework IdCaredGenerator Performer Dispatcher",
+  "MainFile": "Main.xaml"
+}
